@@ -16,7 +16,7 @@ Access current and archived documents and files related to the **IntellidentAI**
 ## 🛠️ Design & Collaboration Tools
 
 **Figma**
-- [Current Project Flow Designs (Yaroslav)](#TBD)
+- [Current Project Flow Designs (Yaroslav)](https://www.figma.com/design/eojSDoCAOQPkCRVNH3ybW2/DentalAI-%7C-Project-flow?node-id=1833-8477)
 - [Updated Project Flow Designs (Michelle)](https://www.figma.com/design/w4FjiWndrGAxU612KvT6I9/Intellident-AI?node-id=70-7)
 
 **Miro**
