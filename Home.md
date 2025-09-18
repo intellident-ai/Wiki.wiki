@@ -20,7 +20,7 @@ Access current and archived documents and files related to the **IntellidentAI**
 - [Updated Project Flow Designs (Michelle)](https://www.figma.com/design/w4FjiWndrGAxU612KvT6I9/Intellident-AI?node-id=70-7)
 
 **Miro**
-- [Project Pipeline Diagrams](https://miro.com/app/board/uXjVN3z36zU=/?share_link_id=377788601674)
+- TBD
 
 ---
 
